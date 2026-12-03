@@ -1,0 +1,1 @@
+Optional: Place heroine.glb here to override procedural rig.

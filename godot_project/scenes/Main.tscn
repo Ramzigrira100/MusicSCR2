@@ -1,0 +1,53 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://scripts/world/WorldBuilder.gd" id="1_world"]
+[ext_resource type="PackedScene" path="res://scenes/player/HeroinePlayer.tscn" id="2_player"]
+[ext_resource type="PackedScene" path="res://scenes/enemies/ShadowGolem.tscn" id="3_enemy"]
+[ext_resource type="PackedScene" path="res://scenes/npc/ElderLyra.tscn" id="4_npc"]
+[ext_resource type="PackedScene" path="res://scenes/ui/MobileHUD.tscn" id="5_hud"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_sky"]
+sky_top_color = Color(0.18, 0.31, 0.52, 1)
+sky_horizon_color = Color(0.68, 0.56, 0.48, 1)
+ground_bottom_color = Color(0.12, 0.14, 0.12, 1)
+ground_horizon_color = Color(0.54, 0.45, 0.38, 1)
+sun_angle_max = 28.0
+
+[sub_resource type="Sky" id="Sky_main"]
+sky_material = SubResource("ProceduralSkyMaterial_sky")
+
+[sub_resource type="Environment" id="Environment_main"]
+background_mode = 2
+sky = SubResource("Sky_main")
+ambient_light_source = 3
+ambient_light_energy = 0.65
+tonemap_mode = 3
+fog_enabled = true
+fog_mode = 1
+fog_light_color = Color(0.56, 0.52, 0.48, 1)
+fog_density = 0.0085
+glow_enabled = true
+glow_intensity = 0.45
+
+[node name="Main" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_main")
+
+[node name="SunLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.848048, -0.34202, 0.40468, 0, 0.763796, 0.645458, -0.529919, -0.54738, 0.647736, 0, 18, 0)
+light_color = Color(1, 0.92, 0.8, 1)
+light_energy = 1.45
+shadow_enabled = true
+directional_shadow_max_distance = 55.0
+
+[node name="WorldBuilder" type="Node3D" parent="."]
+script = ExtResource("1_world")
+enemy_scene = ExtResource("3_enemy")
+npc_scene = ExtResource("4_npc")
+
+[node name="HeroinePlayer" parent="." instance=ExtResource("2_player")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 3.2)
+
+[node name="MobileHUD" parent="." instance=ExtResource("5_hud")]
+player_path = NodePath("../HeroinePlayer")

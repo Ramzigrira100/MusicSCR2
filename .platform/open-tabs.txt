@@ -1,0 +1,4 @@
+#v2
+1
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/gradle-import-1795593581306/app/src/main/java/com/powermusic/audio/AudioFxEngine.java	35278	726	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/gradle-import-1795593581306/app/src/main/java/com/powermusic/audio/NeonDspAudioProcessor.java	0	2771	text

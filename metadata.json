@@ -1,0 +1,6 @@
+{
+  "name": "Ashen Valence — Godot 4.7 Android 3D RPG Studio",
+  "description": "Complete Godot 4.7.2 Android 3D Action RPG project generator featuring a realistic 3D female protagonist, PBR shaders, mobile touch HUD, combat/quest/inventory systems, and direct ZIP export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
