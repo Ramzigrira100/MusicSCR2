@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="xposed_scope">
+        <item>com.android.systemui</item>
+        <item>android</item>
+        <item>com.transsion.XOSLauncher</item>
+        <item>com.transsion.hilauncher</item>
+        <item>com.transsion.launcher</item>
+        <item>com.transsion.launcher3</item>
+        <item>com.android.launcher3</item>
+        <item>com.google.android.apps.nexuslauncher</item>
+        <item>com.miui.home</item>
+        <item>com.sec.android.app.launcher</item>
+        <item>com.oppo.launcher</item>
+        <item>com.oplus.launcher</item>
+        <item>com.android.settings</item>
+        <item>com.transsion.smartpanel</item>
+        <item>com.transsion.os.smartpanel</item>
+        <item>com.transsion.xos.smartpanel</item>
+        <item>com.transsion.sidebar</item>
+        <item>com.transsion.smartsidebar</item>
+        <item>com.transsion.floatwindow</item>
+    </string-array>
+</resources>
